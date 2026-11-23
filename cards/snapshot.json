@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-22T11:29:32.353Z",
+  "generatedAt": "2026-11-23T12:51:40.489Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -45,11 +45,11 @@
     ]
   },
   "contributions": {
-    "allTime": 2776,
+    "allTime": 2780,
     "pastYear": 928,
-    "commits": 748,
-    "pullRequests": 116,
-    "issues": 25,
+    "commits": 745,
+    "pullRequests": 118,
+    "issues": 26,
     "reviews": 18,
     "private": 0
   },
@@ -107,7 +107,7 @@
       67,
       31,
       4,
-      0
+      4
     ]
   },
   "languages": [
