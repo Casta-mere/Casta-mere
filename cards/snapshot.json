@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T12:40:45.736Z",
+  "generatedAt": "2026-11-27T12:27:46.417Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
     "createdYear": 2021,
-    "followers": 20
+    "followers": 19
   },
   "repos": {
     "count": 69,
@@ -45,10 +45,10 @@
     ]
   },
   "contributions": {
-    "allTime": 2782,
-    "pastYear": 930,
-    "commits": 746,
-    "pullRequests": 119,
+    "allTime": 2791,
+    "pastYear": 939,
+    "commits": 748,
+    "pullRequests": 126,
     "issues": 26,
     "reviews": 18,
     "private": 0
@@ -107,7 +107,7 @@
       67,
       31,
       4,
-      6
+      15
     ]
   },
   "languages": [
