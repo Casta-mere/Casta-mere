@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T12:01:54.914Z",
+  "generatedAt": "2026-12-06T11:59:01.758Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -55,7 +55,6 @@
   },
   "calendar": {
     "weeks": [
-      4,
       0,
       0,
       1,
@@ -107,7 +106,8 @@
       31,
       13,
       25,
-      82
+      82,
+      0
     ]
   },
   "languages": [
