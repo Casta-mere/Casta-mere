@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T13:33:58.860Z",
+  "generatedAt": "2026-12-08T14:31:17.421Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -45,10 +45,10 @@
     ]
   },
   "contributions": {
-    "allTime": 2899,
-    "pastYear": 1042,
-    "commits": 803,
-    "pullRequests": 171,
+    "allTime": 2926,
+    "pastYear": 1069,
+    "commits": 819,
+    "pullRequests": 182,
     "issues": 26,
     "reviews": 21,
     "private": 0
@@ -106,8 +106,8 @@
       31,
       13,
       25,
-      87,
-      2
+      91,
+      25
     ]
   },
   "languages": [
@@ -129,7 +129,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 4236842
+      "bytes": 4253895
     },
     {
       "name": "C++",
