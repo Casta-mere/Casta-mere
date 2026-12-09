@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T14:31:17.421Z",
+  "generatedAt": "2026-12-09T16:50:44.279Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -8,7 +8,7 @@
     "followers": 19
   },
   "repos": {
-    "count": 69,
+    "count": 70,
     "stars": 22,
     "forks": 5,
     "top": [
@@ -45,10 +45,10 @@
     ]
   },
   "contributions": {
-    "allTime": 2926,
-    "pastYear": 1069,
-    "commits": 819,
-    "pullRequests": 182,
+    "allTime": 2977,
+    "pastYear": 1120,
+    "commits": 868,
+    "pullRequests": 183,
     "issues": 26,
     "reviews": 21,
     "private": 0
@@ -107,7 +107,7 @@
       13,
       25,
       91,
-      25
+      76
     ]
   },
   "languages": [
@@ -124,12 +124,12 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 4431532
+      "bytes": 4762389
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 4253895
+      "bytes": 4256665
     },
     {
       "name": "C++",
@@ -164,7 +164,7 @@
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 97142
+      "bytes": 105638
     },
     {
       "name": "PowerShell",
