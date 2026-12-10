@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T16:50:44.279Z",
+  "generatedAt": "2026-12-10T07:34:44.356Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -45,10 +45,10 @@
     ]
   },
   "contributions": {
-    "allTime": 2977,
-    "pastYear": 1120,
-    "commits": 868,
-    "pullRequests": 183,
+    "allTime": 3003,
+    "pastYear": 1146,
+    "commits": 889,
+    "pullRequests": 188,
     "issues": 26,
     "reviews": 21,
     "private": 0
@@ -106,165 +106,200 @@
       31,
       13,
       25,
-      91,
-      76
+      94,
+      99
     ]
   },
   "languages": [
     {
-      "name": "Python",
-      "color": "#3572A5",
-      "bytes": 5452155
-    },
-    {
-      "name": "C#",
-      "color": "#7355dd",
-      "bytes": 5087006
-    },
-    {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 4762389
+      "bytes": 178973
     },
     {
-      "name": "JavaScript",
-      "color": "#f1e05a",
-      "bytes": 4256665
-    },
-    {
-      "name": "C++",
-      "color": "#f34b7d",
-      "bytes": 3227558
-    },
-    {
-      "name": "TeX",
-      "color": "#3D6117",
-      "bytes": 536436
-    },
-    {
-      "name": "Shell",
-      "color": "#89e051",
-      "bytes": 216172
+      "name": "Python",
+      "color": "#3572A5",
+      "bytes": 66915
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "bytes": 168778
+      "bytes": 32773
+    },
+    {
+      "name": "TeX",
+      "color": "#3D6117",
+      "bytes": 22972
     },
     {
       "name": "MDX",
       "color": "#fcb32c",
-      "bytes": 152489
+      "bytes": 20671
     },
     {
-      "name": "Java",
-      "color": "#b07219",
-      "bytes": 115332
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "bytes": 18941
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 105638
+      "bytes": 12934
     },
     {
-      "name": "PowerShell",
-      "color": "#012456",
-      "bytes": 74186
-    },
-    {
-      "name": "C",
-      "color": "#555555",
-      "bytes": 67853
-    },
-    {
-      "name": "Stylus",
-      "color": "#ff6347",
-      "bytes": 64442
-    },
-    {
-      "name": "Less",
-      "color": "#1d365d",
-      "bytes": 63132
-    },
-    {
-      "name": "SCSS",
-      "color": "#c6538c",
-      "bytes": 43931
-    },
-    {
-      "name": "Pug",
-      "color": "#a86454",
-      "bytes": 25313
+      "name": "Shell",
+      "color": "#89e051",
+      "bytes": 12740
     },
     {
       "name": "Vue",
       "color": "#41b883",
-      "bytes": 19241
+      "bytes": 10084
     },
     {
-      "name": "Batchfile",
-      "color": "#C1F12E",
-      "bytes": 17418
+      "name": "Dart",
+      "color": "#00B4AB",
+      "bytes": 7880
+    },
+    {
+      "name": "Java",
+      "color": "#b07219",
+      "bytes": 6563
+    },
+    {
+      "name": "SCSS",
+      "color": "#c6538c",
+      "bytes": 1176
     },
     {
       "name": "Dockerfile",
       "color": "#384d54",
-      "bytes": 15730
-    },
-    {
-      "name": "Emacs Lisp",
-      "color": "#c065db",
-      "bytes": 5041
-    },
-    {
-      "name": "Inno Setup",
-      "color": "#264b99",
-      "bytes": 3359
-    },
-    {
-      "name": "HLSL",
-      "color": "#aace60",
-      "bytes": 3261
-    },
-    {
-      "name": "Smarty",
-      "color": "#f0c040",
-      "bytes": 3014
+      "bytes": 540
     },
     {
       "name": "Go Template",
       "color": "#00ADD8",
-      "bytes": 2777
+      "bytes": 229
+    },
+    {
+      "name": "Emacs Lisp",
+      "color": "#c065db",
+      "bytes": 216
     },
     {
       "name": "Makefile",
       "color": "#427819",
-      "bytes": 2726
-    },
-    {
-      "name": "Ruby",
-      "color": "#701516",
-      "bytes": 1792
+      "bytes": 114
     },
     {
       "name": "Awk",
       "color": "#c30e9b",
-      "bytes": 717
+      "bytes": 101
     },
     {
-      "name": "Mako",
-      "color": "#7e858d",
-      "bytes": 469
+      "name": "Smarty",
+      "color": "#f0c040",
+      "bytes": 101
+    },
+    {
+      "name": "Ruby",
+      "color": "#701516",
+      "bytes": 97
+    },
+    {
+      "name": "Swift",
+      "color": "#F05138",
+      "bytes": 64
+    },
+    {
+      "name": "Sass",
+      "color": "#a53b70",
+      "bytes": 61
     },
     {
       "name": "Lua",
       "color": "#000080",
-      "bytes": 422
+      "bytes": 32
+    },
+    {
+      "name": "Batchfile",
+      "color": "#C1F12E",
+      "bytes": 18
+    },
+    {
+      "name": "C++",
+      "color": "#f34b7d",
+      "bytes": 17
+    },
+    {
+      "name": "C#",
+      "color": "#7355dd",
+      "bytes": 14
+    },
+    {
+      "name": "Kotlin",
+      "color": "#A97BFF",
+      "bytes": 12
     },
     {
       "name": "VBScript",
       "color": "#15dcdc",
-      "bytes": 370
+      "bytes": 12
+    },
+    {
+      "name": "Mako",
+      "color": "#7e858d",
+      "bytes": 11
+    },
+    {
+      "name": "PLpgSQL",
+      "color": "#336790",
+      "bytes": 11
+    },
+    {
+      "name": "CMake",
+      "color": "#DA3434",
+      "bytes": 10
+    },
+    {
+      "name": "EJS",
+      "color": "#a91e50",
+      "bytes": 8
+    },
+    {
+      "name": "Less",
+      "color": "#1d365d",
+      "bytes": 3
+    },
+    {
+      "name": "Mustache",
+      "color": "#724b3b",
+      "bytes": 3
+    },
+    {
+      "name": "AIDL",
+      "color": "#34EB6B",
+      "bytes": 2
+    },
+    {
+      "name": "C",
+      "color": "#555555",
+      "bytes": 2
+    },
+    {
+      "name": "Stylus",
+      "color": "#ff6347",
+      "bytes": 2
+    },
+    {
+      "name": "Gherkin",
+      "color": "#5B2063",
+      "bytes": 1
+    },
+    {
+      "name": "NSIS",
+      "color": null,
+      "bytes": 1
     }
   ]
 }

@@ -16,23 +16,23 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <text class="h" x="21" y="33">Languages</text>
 <clipPath id="bgp-native-languages-dark"><rect x="21" y="49" width="288" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bgp-native-languages-dark)" opacity="0.75">
-<rect x="21" y="49" width="61.93" height="8" fill="#3572A5"/>
-<rect x="84.93" y="49" width="57.77" height="8" fill="#7355dd"/>
-<rect x="144.7" y="49" width="53.88" height="8" fill="#3178c6"/>
-<rect x="200.58" y="49" width="48.32" height="8" fill="#f1e05a"/>
-<rect x="250.9" y="49" width="36.66" height="8" fill="#f34b7d"/>
-<rect x="289.56" y="49" width="19.44" height="8" fill="#8b949e"/>
+<rect x="21" y="49" width="126.21" height="8" fill="#3178c6"/>
+<rect x="149.21" y="49" width="47.26" height="8" fill="#3572A5"/>
+<rect x="198.47" y="49" width="23.07" height="8" fill="#00ADD8"/>
+<rect x="223.55" y="49" width="16.12" height="8" fill="#3D6117"/>
+<rect x="241.67" y="49" width="14.46" height="8" fill="#fcb32c"/>
+<rect x="258.13" y="49" width="50.87" height="8" fill="#8b949e"/>
 </g>
-<circle cx="25" cy="76" r="4" fill="#3572A5" opacity="0.8"/>
-<text class="lg" x="35" y="80">Python <tspan class="m" dx="1">22.3%</tspan></text>
-<circle cx="175" cy="76" r="4" fill="#7355dd" opacity="0.8"/>
-<text class="lg" x="185" y="80">C# <tspan class="m" dx="1">20.8%</tspan></text>
-<circle cx="25" cy="96" r="4" fill="#3178c6" opacity="0.8"/>
-<text class="lg" x="35" y="100">TypeScript <tspan class="m" dx="1">19.4%</tspan></text>
-<circle cx="175" cy="96" r="4" fill="#f1e05a" opacity="0.8"/>
-<text class="lg" x="185" y="100">JavaScript <tspan class="m" dx="1">17.4%</tspan></text>
-<circle cx="25" cy="116" r="4" fill="#f34b7d" opacity="0.8"/>
-<text class="lg" x="35" y="120">C++ <tspan class="m" dx="1">13.2%</tspan></text>
+<circle cx="25" cy="76" r="4" fill="#3178c6" opacity="0.8"/>
+<text class="lg" x="35" y="80">TypeScript <tspan class="m" dx="1">45.4%</tspan></text>
+<circle cx="175" cy="76" r="4" fill="#3572A5" opacity="0.8"/>
+<text class="lg" x="185" y="80">Python <tspan class="m" dx="1">17.0%</tspan></text>
+<circle cx="25" cy="96" r="4" fill="#00ADD8" opacity="0.8"/>
+<text class="lg" x="35" y="100">Go <tspan class="m" dx="1">8.3%</tspan></text>
+<circle cx="175" cy="96" r="4" fill="#3D6117" opacity="0.8"/>
+<text class="lg" x="185" y="100">TeX <tspan class="m" dx="1">5.8%</tspan></text>
+<circle cx="25" cy="116" r="4" fill="#fcb32c" opacity="0.8"/>
+<text class="lg" x="35" y="120">MDX <tspan class="m" dx="1">5.2%</tspan></text>
 <circle cx="175" cy="116" r="4" fill="#8b949e" opacity="0.8"/>
-<text class="lg" x="185" y="120">Other <tspan class="m" dx="1">7.0%</tspan></text>
+<text class="lg" x="185" y="120">Other <tspan class="m" dx="1">18.3%</tspan></text>
 </svg>
