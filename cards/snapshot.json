@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T07:34:44.356Z",
+  "generatedAt": "2026-12-10T18:21:08.594Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -45,10 +45,10 @@
     ]
   },
   "contributions": {
-    "allTime": 3003,
-    "pastYear": 1146,
-    "commits": 889,
-    "pullRequests": 188,
+    "allTime": 3007,
+    "pastYear": 1150,
+    "commits": 890,
+    "pullRequests": 191,
     "issues": 26,
     "reviews": 21,
     "private": 0
@@ -107,24 +107,24 @@
       13,
       25,
       94,
-      99
+      103
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 178973
+      "bytes": 179030
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 66915
+      "bytes": 66914
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "bytes": 32773
+      "bytes": 32726
     },
     {
       "name": "TeX",
@@ -139,7 +139,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 18941
+      "bytes": 18942
     },
     {
       "name": "CSS",
@@ -154,12 +154,12 @@
     {
       "name": "Vue",
       "color": "#41b883",
-      "bytes": 10084
+      "bytes": 10144
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "bytes": 7880
+      "bytes": 7930
     },
     {
       "name": "Java",
@@ -214,7 +214,7 @@
     {
       "name": "Sass",
       "color": "#a53b70",
-      "bytes": 61
+      "bytes": 60
     },
     {
       "name": "Lua",
@@ -237,14 +237,14 @@
       "bytes": 14
     },
     {
-      "name": "Kotlin",
-      "color": "#A97BFF",
-      "bytes": 12
-    },
-    {
       "name": "VBScript",
       "color": "#15dcdc",
       "bytes": 12
+    },
+    {
+      "name": "Kotlin",
+      "color": "#A97BFF",
+      "bytes": 11
     },
     {
       "name": "Mako",
