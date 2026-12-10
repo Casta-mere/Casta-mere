@@ -21,4 +21,5 @@ jobs:
         with:
           token: ${{ secrets.STATS_TOKEN }}
           include_forks: true
+          languages_from: authored
           exclude_langs: HTML
