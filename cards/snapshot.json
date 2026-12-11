@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T18:21:08.594Z",
+  "generatedAt": "2026-12-11T19:42:21.557Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -114,7 +114,7 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 179030
+      "bytes": 178931
     },
     {
       "name": "Python",
@@ -124,7 +124,7 @@
     {
       "name": "Go",
       "color": "#00ADD8",
-      "bytes": 32726
+      "bytes": 32830
     },
     {
       "name": "TeX",
@@ -139,7 +139,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 18942
+      "bytes": 18939
     },
     {
       "name": "CSS",
@@ -159,7 +159,7 @@
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "bytes": 7930
+      "bytes": 7929
     },
     {
       "name": "Java",
@@ -252,13 +252,13 @@
       "bytes": 11
     },
     {
-      "name": "PLpgSQL",
-      "color": "#336790",
-      "bytes": 11
-    },
-    {
       "name": "CMake",
       "color": "#DA3434",
+      "bytes": 10
+    },
+    {
+      "name": "PLpgSQL",
+      "color": "#336790",
       "bytes": 10
     },
     {
