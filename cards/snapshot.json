@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T18:21:37.139Z",
+  "generatedAt": "2026-12-14T19:26:23.840Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -45,9 +45,9 @@
     ]
   },
   "contributions": {
-    "allTime": 3007,
-    "pastYear": 1150,
-    "commits": 890,
+    "allTime": 3022,
+    "pastYear": 1165,
+    "commits": 905,
     "pullRequests": 191,
     "issues": 26,
     "reviews": 21,
@@ -105,26 +105,26 @@
       31,
       13,
       25,
-      94,
-      103,
-      0
+      97,
+      110,
+      5
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 178931
+      "bytes": 180479
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 66914
+      "bytes": 67050
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "bytes": 32830
+      "bytes": 33380
     },
     {
       "name": "TeX",
@@ -139,27 +139,27 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 18939
+      "bytes": 19098
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 12934
+      "bytes": 12936
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "bytes": 12740
+      "bytes": 12605
     },
     {
       "name": "Vue",
       "color": "#41b883",
-      "bytes": 10144
+      "bytes": 10247
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "bytes": 7929
+      "bytes": 7930
     },
     {
       "name": "Java",
@@ -174,7 +174,7 @@
     {
       "name": "Dockerfile",
       "color": "#384d54",
-      "bytes": 540
+      "bytes": 541
     },
     {
       "name": "Go Template",
@@ -237,6 +237,11 @@
       "bytes": 14
     },
     {
+      "name": "PLpgSQL",
+      "color": "#336790",
+      "bytes": 12
+    },
+    {
       "name": "VBScript",
       "color": "#15dcdc",
       "bytes": 12
@@ -254,11 +259,6 @@
     {
       "name": "CMake",
       "color": "#DA3434",
-      "bytes": 10
-    },
-    {
-      "name": "PLpgSQL",
-      "color": "#336790",
       "bytes": 10
     },
     {
