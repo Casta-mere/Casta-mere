@@ -74,13 +74,13 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <rect class="wk" x="250.42" y="205.98" width="3.96" height="4.02" rx="1"/>
 <rect class="wk" x="255.88" y="193.31" width="3.96" height="16.69" rx="1"/>
 <rect class="wk" x="261.34" y="186.2" width="3.96" height="23.8" rx="1"/>
-<rect class="wk" x="266.8" y="193.31" width="3.96" height="16.69" rx="1"/>
-<rect class="wk" x="272.26" y="189.29" width="3.96" height="20.71" rx="1"/>
+<rect class="wk" x="266.8" y="193" width="3.96" height="17" rx="1"/>
+<rect class="wk" x="272.26" y="188.36" width="3.96" height="21.64" rx="1"/>
 <rect class="wk" x="277.73" y="200.42" width="3.96" height="9.58" rx="1"/>
 <rect class="wk" x="283.19" y="205.98" width="3.96" height="4.02" rx="1"/>
 <rect class="wk" x="288.65" y="202.27" width="3.96" height="7.73" rx="1"/>
-<rect class="wk" x="294.11" y="180.02" width="3.96" height="29.98" rx="1"/>
+<rect class="wk" x="294.11" y="179.09" width="3.96" height="30.91" rx="1"/>
 <rect class="wk" x="299.58" y="176" width="3.96" height="34" rx="1"/>
-<rect class="wk" x="305.04" y="208.45" width="3.96" height="1.55" rx="1"/>
+<rect class="wk" x="305.04" y="205.36" width="3.96" height="4.64" rx="1"/>
 <text class="c" x="165" y="224" text-anchor="middle">last 52 weeks</text>
 </svg>

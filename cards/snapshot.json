@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T19:26:23.840Z",
+  "generatedAt": "2026-12-15T23:14:57.380Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -45,10 +45,10 @@
     ]
   },
   "contributions": {
-    "allTime": 3022,
-    "pastYear": 1165,
-    "commits": 905,
-    "pullRequests": 191,
+    "allTime": 3039,
+    "pastYear": 1182,
+    "commits": 920,
+    "pullRequests": 193,
     "issues": 26,
     "reviews": 21,
     "private": 0
@@ -100,31 +100,31 @@
       13,
       54,
       77,
-      54,
-      67,
+      55,
+      70,
       31,
       13,
       25,
-      97,
+      100,
       110,
-      5
+      15
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 180479
+      "bytes": 180568
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 67050
+      "bytes": 67987
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "bytes": 33380
+      "bytes": 33442
     },
     {
       "name": "TeX",
@@ -139,27 +139,27 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 19098
+      "bytes": 18798
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 12936
+      "bytes": 12945
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "bytes": 12605
+      "bytes": 12381
     },
     {
       "name": "Vue",
       "color": "#41b883",
-      "bytes": 10247
+      "bytes": 10229
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "bytes": 7930
+      "bytes": 7929
     },
     {
       "name": "Java",
@@ -175,6 +175,11 @@
       "name": "Dockerfile",
       "color": "#384d54",
       "bytes": 541
+    },
+    {
+      "name": "Swift",
+      "color": "#F05138",
+      "bytes": 491
     },
     {
       "name": "Go Template",
@@ -207,14 +212,9 @@
       "bytes": 97
     },
     {
-      "name": "Swift",
-      "color": "#F05138",
-      "bytes": 64
-    },
-    {
       "name": "Sass",
       "color": "#a53b70",
-      "bytes": 60
+      "bytes": 59
     },
     {
       "name": "Lua",
