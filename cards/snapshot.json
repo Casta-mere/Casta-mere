@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T23:14:57.380Z",
+  "generatedAt": "2026-12-16T14:29:04.635Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -45,10 +45,10 @@
     ]
   },
   "contributions": {
-    "allTime": 3039,
-    "pastYear": 1182,
-    "commits": 920,
-    "pullRequests": 193,
+    "allTime": 3051,
+    "pastYear": 1194,
+    "commits": 931,
+    "pullRequests": 194,
     "issues": 26,
     "reviews": 21,
     "private": 0
@@ -100,31 +100,31 @@
       13,
       54,
       77,
-      55,
+      56,
       70,
       31,
       13,
       25,
-      100,
+      101,
       110,
-      15
+      25
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 180568
+      "bytes": 180552
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 67987
+      "bytes": 69514
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "bytes": 33442
+      "bytes": 33455
     },
     {
       "name": "TeX",
@@ -134,37 +134,37 @@
     {
       "name": "MDX",
       "color": "#fcb32c",
-      "bytes": 20671
+      "bytes": 20662
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 18798
+      "bytes": 18984
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 12945
+      "bytes": 13135
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "bytes": 12381
+      "bytes": 12608
     },
     {
       "name": "Vue",
       "color": "#41b883",
-      "bytes": 10229
+      "bytes": 10224
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "bytes": 7929
+      "bytes": 7931
     },
     {
       "name": "Java",
       "color": "#b07219",
-      "bytes": 6563
+      "bytes": 6566
     },
     {
       "name": "SCSS",
@@ -172,14 +172,14 @@
       "bytes": 1176
     },
     {
+      "name": "Swift",
+      "color": "#F05138",
+      "bytes": 549
+    },
+    {
       "name": "Dockerfile",
       "color": "#384d54",
       "bytes": 541
-    },
-    {
-      "name": "Swift",
-      "color": "#F05138",
-      "bytes": 491
     },
     {
       "name": "Go Template",
