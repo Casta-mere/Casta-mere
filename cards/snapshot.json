@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T09:57:36.465Z",
+  "generatedAt": "2026-12-18T09:42:25.262Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -45,10 +45,10 @@
     ]
   },
   "contributions": {
-    "allTime": 3051,
-    "pastYear": 1194,
-    "commits": 931,
-    "pullRequests": 194,
+    "allTime": 3061,
+    "pastYear": 1204,
+    "commits": 936,
+    "pullRequests": 199,
     "issues": 26,
     "reviews": 21,
     "private": 0
@@ -107,24 +107,24 @@
       25,
       101,
       110,
-      25
+      35
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 180913
+      "bytes": 181131
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 69514
+      "bytes": 70478
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "bytes": 32644
+      "bytes": 32698
     },
     {
       "name": "TeX",
@@ -139,27 +139,27 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 18722
-    },
-    {
-      "name": "CSS",
-      "color": "#663399",
-      "bytes": 13129
+      "bytes": 18826
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "bytes": 12571
+      "bytes": 13538
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "bytes": 13145
     },
     {
       "name": "Vue",
       "color": "#41b883",
-      "bytes": 10987
+      "bytes": 10953
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "bytes": 7933
+      "bytes": 7926
     },
     {
       "name": "Java",
@@ -174,12 +174,12 @@
     {
       "name": "Swift",
       "color": "#F05138",
-      "bytes": 549
+      "bytes": 563
     },
     {
       "name": "Dockerfile",
       "color": "#384d54",
-      "bytes": 535
+      "bytes": 536
     },
     {
       "name": "Go Template",
@@ -214,7 +214,7 @@
     {
       "name": "Sass",
       "color": "#a53b70",
-      "bytes": 59
+      "bytes": 55
     },
     {
       "name": "Lua",
