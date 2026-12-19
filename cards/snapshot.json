@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T09:42:25.262Z",
+  "generatedAt": "2026-12-19T09:18:47.892Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -8,7 +8,7 @@
     "followers": 19
   },
   "repos": {
-    "count": 70,
+    "count": 71,
     "stars": 22,
     "forks": 5,
     "top": [
@@ -45,10 +45,10 @@
     ]
   },
   "contributions": {
-    "allTime": 3061,
-    "pastYear": 1204,
-    "commits": 936,
-    "pullRequests": 199,
+    "allTime": 3073,
+    "pastYear": 1216,
+    "commits": 941,
+    "pullRequests": 205,
     "issues": 26,
     "reviews": 21,
     "private": 0
@@ -107,14 +107,14 @@
       25,
       101,
       110,
-      35
+      47
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 181131
+      "bytes": 186963
     },
     {
       "name": "Python",
@@ -124,7 +124,7 @@
     {
       "name": "Go",
       "color": "#00ADD8",
-      "bytes": 32698
+      "bytes": 32702
     },
     {
       "name": "TeX",
@@ -139,27 +139,27 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 18826
+      "bytes": 18825
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "bytes": 13538
+      "bytes": 13778
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 13145
+      "bytes": 13146
     },
     {
       "name": "Vue",
       "color": "#41b883",
-      "bytes": 10953
+      "bytes": 10951
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "bytes": 7926
+      "bytes": 7924
     },
     {
       "name": "Java",
@@ -179,7 +179,7 @@
     {
       "name": "Dockerfile",
       "color": "#384d54",
-      "bytes": 536
+      "bytes": 558
     },
     {
       "name": "Go Template",

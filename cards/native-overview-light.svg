@@ -28,7 +28,7 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <text class="v" x="309" y="134" text-anchor="end">1.2k</text>
 <path class="ic" transform="translate(21 146.5) scale(0.75)" d="M3.25 13.25v-10a1.5 1.5 0 0 1 1.5-1.5h8v10h-8a1.5 1.5 0 0 0 0 3h8"/>
 <text class="l" x="39" y="157">Repositories</text>
-<text class="v" x="309" y="157" text-anchor="end">70</text>
+<text class="v" x="309" y="157" text-anchor="end">71</text>
 <rect class="wk" x="21" y="209" width="3.96" height="1" rx="1"/>
 <rect class="wk" x="26.46" y="209" width="3.96" height="1" rx="1"/>
 <rect class="wk" x="31.92" y="209" width="3.96" height="1" rx="1"/>
@@ -81,6 +81,6 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <rect class="wk" x="288.65" y="202.27" width="3.96" height="7.73" rx="1"/>
 <rect class="wk" x="294.11" y="178.78" width="3.96" height="31.22" rx="1"/>
 <rect class="wk" x="299.58" y="176" width="3.96" height="34" rx="1"/>
-<rect class="wk" x="305.04" y="199.18" width="3.96" height="10.82" rx="1"/>
+<rect class="wk" x="305.04" y="195.47" width="3.96" height="14.53" rx="1"/>
 <text class="c" x="165" y="224" text-anchor="middle">last 52 weeks</text>
 </svg>
