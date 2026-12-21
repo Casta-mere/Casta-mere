@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T09:28:18.246Z",
+  "generatedAt": "2026-12-21T10:41:59.958Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -45,11 +45,11 @@
     ]
   },
   "contributions": {
-    "allTime": 3077,
-    "pastYear": 1220,
-    "commits": 944,
-    "pullRequests": 206,
-    "issues": 26,
+    "allTime": 3102,
+    "pastYear": 1245,
+    "commits": 956,
+    "pullRequests": 218,
+    "issues": 27,
     "reviews": 21,
     "private": 0
   },
@@ -107,24 +107,24 @@
       101,
       110,
       47,
-      4
+      29
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 187231
+      "bytes": 189509
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 70570
+      "bytes": 72467
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "bytes": 32702
+      "bytes": 34198
     },
     {
       "name": "TeX",
@@ -139,27 +139,27 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 18828
+      "bytes": 18855
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "bytes": 13791
+      "bytes": 14056
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 13146
+      "bytes": 13216
     },
     {
       "name": "Vue",
       "color": "#41b883",
-      "bytes": 11021
+      "bytes": 11111
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "bytes": 7924
+      "bytes": 7929
     },
     {
       "name": "Java",
@@ -179,7 +179,7 @@
     {
       "name": "Dockerfile",
       "color": "#384d54",
-      "bytes": 558
+      "bytes": 560
     },
     {
       "name": "Go Template",
@@ -194,7 +194,7 @@
     {
       "name": "Makefile",
       "color": "#427819",
-      "bytes": 111
+      "bytes": 113
     },
     {
       "name": "Awk",
@@ -237,11 +237,6 @@
       "bytes": 14
     },
     {
-      "name": "PLpgSQL",
-      "color": "#336790",
-      "bytes": 12
-    },
-    {
       "name": "VBScript",
       "color": "#15dcdc",
       "bytes": 12
@@ -254,6 +249,11 @@
     {
       "name": "Mako",
       "color": "#7e858d",
+      "bytes": 11
+    },
+    {
+      "name": "PLpgSQL",
+      "color": "#336790",
       "bytes": 11
     },
     {
