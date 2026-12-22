@@ -16,19 +16,19 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <text class="h" x="21" y="33">Languages</text>
 <clipPath id="bgp-native-languages-light"><rect x="21" y="49" width="288" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bgp-native-languages-light)" opacity="0.75">
-<rect x="21" y="49" width="127.05" height="8" fill="#3178c6"/>
-<rect x="150.05" y="49" width="48.65" height="8" fill="#3572A5"/>
-<rect x="200.7" y="49" width="22.8" height="8" fill="#00ADD8"/>
-<rect x="225.49" y="49" width="15.29" height="8" fill="#3D6117"/>
-<rect x="242.78" y="49" width="13.9" height="8" fill="#fcb32c"/>
-<rect x="258.68" y="49" width="50.32" height="8" fill="#8b949e"/>
+<rect x="21" y="49" width="126.92" height="8" fill="#3178c6"/>
+<rect x="149.92" y="49" width="48.6" height="8" fill="#3572A5"/>
+<rect x="200.52" y="49" width="23.05" height="8" fill="#00ADD8"/>
+<rect x="225.57" y="49" width="15.27" height="8" fill="#3D6117"/>
+<rect x="242.85" y="49" width="13.89" height="8" fill="#fcb32c"/>
+<rect x="258.73" y="49" width="50.27" height="8" fill="#8b949e"/>
 </g>
 <circle cx="25" cy="76" r="4" fill="#3178c6" opacity="0.8"/>
 <text class="lg" x="35" y="80">TypeScript <tspan class="m" dx="1">45.7%</tspan></text>
 <circle cx="175" cy="76" r="4" fill="#3572A5" opacity="0.8"/>
 <text class="lg" x="185" y="80">Python <tspan class="m" dx="1">17.5%</tspan></text>
 <circle cx="25" cy="96" r="4" fill="#00ADD8" opacity="0.8"/>
-<text class="lg" x="35" y="100">Go <tspan class="m" dx="1">8.2%</tspan></text>
+<text class="lg" x="35" y="100">Go <tspan class="m" dx="1">8.3%</tspan></text>
 <circle cx="175" cy="96" r="4" fill="#3D6117" opacity="0.8"/>
 <text class="lg" x="185" y="100">TeX <tspan class="m" dx="1">5.5%</tspan></text>
 <circle cx="25" cy="116" r="4" fill="#fcb32c" opacity="0.8"/>
