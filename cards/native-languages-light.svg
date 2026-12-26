@@ -16,23 +16,23 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <text class="h" x="21" y="33">Languages</text>
 <clipPath id="bgp-native-languages-light"><rect x="21" y="49" width="288" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bgp-native-languages-light)" opacity="0.75">
-<rect x="21" y="49" width="124.42" height="8" fill="#3178c6"/>
-<rect x="147.42" y="49" width="53.04" height="8" fill="#3572A5"/>
-<rect x="202.46" y="49" width="22.5" height="8" fill="#00ADD8"/>
-<rect x="226.96" y="49" width="15" height="8" fill="#3D6117"/>
-<rect x="243.96" y="49" width="13.61" height="8" fill="#fcb32c"/>
-<rect x="259.57" y="49" width="49.43" height="8" fill="#8b949e"/>
+<rect x="21" y="49" width="124.27" height="8" fill="#3178c6"/>
+<rect x="147.27" y="49" width="53.65" height="8" fill="#3572A5"/>
+<rect x="202.92" y="49" width="22.52" height="8" fill="#00ADD8"/>
+<rect x="227.44" y="49" width="15.01" height="8" fill="#3D6117"/>
+<rect x="244.45" y="49" width="13.34" height="8" fill="#fcb32c"/>
+<rect x="259.79" y="49" width="49.21" height="8" fill="#8b949e"/>
 </g>
 <circle cx="25" cy="76" r="4" fill="#3178c6" opacity="0.8"/>
-<text class="lg" x="35" y="80">TypeScript <tspan class="m" dx="1">44.8%</tspan></text>
+<text class="lg" x="35" y="80">TypeScript <tspan class="m" dx="1">44.7%</tspan></text>
 <circle cx="175" cy="76" r="4" fill="#3572A5" opacity="0.8"/>
-<text class="lg" x="185" y="80">Python <tspan class="m" dx="1">19.1%</tspan></text>
+<text class="lg" x="185" y="80">Python <tspan class="m" dx="1">19.3%</tspan></text>
 <circle cx="25" cy="96" r="4" fill="#00ADD8" opacity="0.8"/>
 <text class="lg" x="35" y="100">Go <tspan class="m" dx="1">8.1%</tspan></text>
 <circle cx="175" cy="96" r="4" fill="#3D6117" opacity="0.8"/>
 <text class="lg" x="185" y="100">TeX <tspan class="m" dx="1">5.4%</tspan></text>
 <circle cx="25" cy="116" r="4" fill="#fcb32c" opacity="0.8"/>
-<text class="lg" x="35" y="120">MDX <tspan class="m" dx="1">4.9%</tspan></text>
+<text class="lg" x="35" y="120">MDX <tspan class="m" dx="1">4.8%</tspan></text>
 <circle cx="175" cy="116" r="4" fill="#8b949e" opacity="0.8"/>
-<text class="lg" x="185" y="120">Other <tspan class="m" dx="1">17.8%</tspan></text>
+<text class="lg" x="185" y="120">Other <tspan class="m" dx="1">17.7%</tspan></text>
 </svg>

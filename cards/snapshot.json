@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T10:40:53.935Z",
+  "generatedAt": "2026-12-26T10:07:37.471Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -45,9 +45,9 @@
     ]
   },
   "contributions": {
-    "allTime": 3211,
-    "pastYear": 1354,
-    "commits": 1048,
+    "allTime": 3223,
+    "pastYear": 1366,
+    "commits": 1060,
     "pullRequests": 234,
     "issues": 27,
     "reviews": 22,
@@ -107,7 +107,7 @@
       101,
       110,
       47,
-      138
+      150
     ]
   },
   "languages": [
@@ -119,7 +119,7 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 81414
+      "bytes": 82098
     },
     {
       "name": "Go",
@@ -139,12 +139,12 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 18526
+      "bytes": 18527
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "bytes": 14820
+      "bytes": 14844
     },
     {
       "name": "CSS",
@@ -159,7 +159,7 @@
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "bytes": 7910
+      "bytes": 7909
     },
     {
       "name": "Java",
@@ -172,14 +172,14 @@
       "bytes": 1176
     },
     {
-      "name": "Swift",
-      "color": "#F05138",
+      "name": "Dockerfile",
+      "color": "#384d54",
       "bytes": 563
     },
     {
-      "name": "Dockerfile",
-      "color": "#384d54",
-      "bytes": 561
+      "name": "Swift",
+      "color": "#F05138",
+      "bytes": 563
     },
     {
       "name": "Go Template",
@@ -265,6 +265,11 @@
       "name": "EJS",
       "color": "#a91e50",
       "bytes": 9
+    },
+    {
+      "name": "HCL",
+      "color": "#844FBA",
+      "bytes": 3
     },
     {
       "name": "Less",
