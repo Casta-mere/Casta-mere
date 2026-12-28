@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T10:23:53.483Z",
+  "generatedAt": "2026-12-28T11:39:45.902Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -45,10 +45,10 @@
     ]
   },
   "contributions": {
-    "allTime": 3242,
-    "pastYear": 1385,
-    "commits": 1076,
-    "pullRequests": 237,
+    "allTime": 3257,
+    "pastYear": 1399,
+    "commits": 1087,
+    "pullRequests": 240,
     "issues": 27,
     "reviews": 22,
     "private": 0
@@ -107,24 +107,24 @@
       110,
       47,
       152,
-      17
+      32
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 190423
+      "bytes": 191786
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 82601
+      "bytes": 82890
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "bytes": 34357
+      "bytes": 34489
     },
     {
       "name": "TeX",
@@ -139,27 +139,27 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 18604
+      "bytes": 18632
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "bytes": 14393
+      "bytes": 14399
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 13224
+      "bytes": 13425
     },
     {
       "name": "Vue",
       "color": "#41b883",
-      "bytes": 11099
+      "bytes": 11339
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "bytes": 7901
+      "bytes": 7899
     },
     {
       "name": "Java",
@@ -174,7 +174,7 @@
     {
       "name": "Dockerfile",
       "color": "#384d54",
-      "bytes": 563
+      "bytes": 564
     },
     {
       "name": "Swift",
@@ -184,7 +184,7 @@
     {
       "name": "Go Template",
       "color": "#00ADD8",
-      "bytes": 229
+      "bytes": 236
     },
     {
       "name": "Emacs Lisp",
@@ -194,16 +194,16 @@
     {
       "name": "Makefile",
       "color": "#427819",
-      "bytes": 113
-    },
-    {
-      "name": "Awk",
-      "color": "#c30e9b",
-      "bytes": 101
+      "bytes": 114
     },
     {
       "name": "Smarty",
       "color": "#f0c040",
+      "bytes": 114
+    },
+    {
+      "name": "Awk",
+      "color": "#c30e9b",
       "bytes": 101
     },
     {
@@ -252,19 +252,19 @@
       "bytes": 11
     },
     {
-      "name": "PLpgSQL",
-      "color": "#336790",
-      "bytes": 11
-    },
-    {
       "name": "CMake",
       "color": "#DA3434",
       "bytes": 10
     },
     {
+      "name": "PLpgSQL",
+      "color": "#336790",
+      "bytes": 10
+    },
+    {
       "name": "EJS",
       "color": "#a91e50",
-      "bytes": 9
+      "bytes": 8
     },
     {
       "name": "HCL",
