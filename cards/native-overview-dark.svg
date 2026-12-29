@@ -81,6 +81,6 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <rect class="wk" x="288.65" y="185.39" width="3.96" height="24.61" rx="1"/>
 <rect class="wk" x="294.11" y="199.49" width="3.96" height="10.51" rx="1"/>
 <rect class="wk" x="299.58" y="176" width="3.96" height="34" rx="1"/>
-<rect class="wk" x="305.04" y="202.84" width="3.96" height="7.16" rx="1"/>
+<rect class="wk" x="305.04" y="197.92" width="3.96" height="12.08" rx="1"/>
 <text class="c" x="165" y="224" text-anchor="middle">last 52 weeks</text>
 </svg>
