@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T11:06:19.689Z",
+  "generatedAt": "2026-12-30T10:50:40.838Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -45,12 +45,12 @@
     ]
   },
   "contributions": {
-    "allTime": 3279,
-    "pastYear": 1421,
-    "commits": 1099,
+    "allTime": 3281,
+    "pastYear": 1423,
+    "commits": 1100,
     "pullRequests": 250,
     "issues": 27,
-    "reviews": 22,
+    "reviews": 23,
     "private": 0
   },
   "calendar": {
@@ -107,24 +107,24 @@
       110,
       47,
       152,
-      54
+      56
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 192038
+      "bytes": 192025
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 82894
+      "bytes": 82900
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "bytes": 34546
+      "bytes": 34565
     },
     {
       "name": "TeX",
@@ -139,7 +139,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 18619
+      "bytes": 18613
     },
     {
       "name": "Shell",
@@ -154,12 +154,12 @@
     {
       "name": "Vue",
       "color": "#41b883",
-      "bytes": 11292
+      "bytes": 11289
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "bytes": 7897
+      "bytes": 7901
     },
     {
       "name": "Java",
@@ -174,7 +174,7 @@
     {
       "name": "Dockerfile",
       "color": "#384d54",
-      "bytes": 564
+      "bytes": 563
     },
     {
       "name": "Swift",
@@ -214,7 +214,7 @@
     {
       "name": "Sass",
       "color": "#a53b70",
-      "bytes": 55
+      "bytes": 54
     },
     {
       "name": "Lua",
