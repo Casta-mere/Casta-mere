@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T10:50:40.838Z",
+  "generatedAt": "2026-12-31T11:03:39.571Z",
   "user": {
     "login": "Casta-mere",
     "name": "Castamere",
@@ -45,9 +45,9 @@
     ]
   },
   "contributions": {
-    "allTime": 3281,
-    "pastYear": 1423,
-    "commits": 1100,
+    "allTime": 3289,
+    "pastYear": 1431,
+    "commits": 1108,
     "pullRequests": 250,
     "issues": 27,
     "reviews": 23,
@@ -107,7 +107,7 @@
       110,
       47,
       152,
-      56
+      64
     ]
   },
   "languages": [
@@ -119,12 +119,12 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 82900
+      "bytes": 83077
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "bytes": 34565
+      "bytes": 34570
     },
     {
       "name": "TeX",
@@ -139,12 +139,12 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 18613
+      "bytes": 18621
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "bytes": 14399
+      "bytes": 14420
     },
     {
       "name": "CSS",
@@ -159,7 +159,7 @@
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "bytes": 7901
+      "bytes": 7898
     },
     {
       "name": "Java",
@@ -192,14 +192,14 @@
       "bytes": 216
     },
     {
-      "name": "Makefile",
-      "color": "#427819",
-      "bytes": 114
-    },
-    {
       "name": "Smarty",
       "color": "#f0c040",
       "bytes": 114
+    },
+    {
+      "name": "Makefile",
+      "color": "#427819",
+      "bytes": 113
     },
     {
       "name": "Awk",
@@ -277,11 +277,6 @@
       "bytes": 3
     },
     {
-      "name": "AIDL",
-      "color": "#34EB6B",
-      "bytes": 2
-    },
-    {
       "name": "C",
       "color": "#555555",
       "bytes": 2
@@ -295,6 +290,11 @@
       "name": "Stylus",
       "color": "#ff6347",
       "bytes": 2
+    },
+    {
+      "name": "AIDL",
+      "color": "#34EB6B",
+      "bytes": 1
     },
     {
       "name": "Gherkin",
